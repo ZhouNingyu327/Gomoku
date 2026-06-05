@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+.venv/
+venv/
+
+# IDE
+.idea/
+
+# 调试与本地
+debug-*.log
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db
