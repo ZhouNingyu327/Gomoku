@@ -2,7 +2,7 @@
 
 **数算B课程大作业** · 15×15 五子棋 · 黑棋连珠禁手 · **Minimax + Alpha-Beta** 人机对战
 
-**GitHub：** `https://github.com/你的用户名/Gomoku`（请替换为实际仓库地址）
+**GitHub：** `https://github.com/ZhouNingyu327/Gomoku`
 
 ---
 
